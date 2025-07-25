@@ -3,7 +3,7 @@
 ## 1. Problem Description and Proposed Solution
 
 ### Problem
-At the Yamaha museum, visitors frequently have questions about the motorcycles on display — including their features, history, and technical specifications. Currently, a Yamaha employee is responsible for guiding visitors and answering these questions, which interrupts their primary job. To address this issue, MSc. Andrés Arteaga has taken charge of designing and building a museum guide robot, with a focus on the hardware. While the hardware is still under development, there is currently no interactive software solution that provides personalized responses to visitors or allows the monitoring and control of the robot’s behavior during guided tours.
+At the Yamaha museum, visitors frequently have questions about the motorcycles on display including their features, history, and technical specifications. Currently, a Yamaha employee is responsible for guiding visitors and answering these questions, which interrupts their primary job. To address this issue, MSc. Andrés Arteaga has taken charge of designing and building a museum guide robot, with a focus on the hardware. While the hardware is still under development, there is currently no interactive software solution that provides personalized responses to visitors or allows the monitoring and control of the robot’s behavior during guided tours.
 
 ### Proposed Solution
 We propose developing a software system that controls and integrates a smart robot capable of interacting with visitors using Natural Language Processing (Speech-to-Text, Large Language Model, Text-to-Speech). The solution 
