@@ -1,0 +1,1 @@
+Sprint 0 for project II, EAFIT.
