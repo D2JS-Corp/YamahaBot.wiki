@@ -90,3 +90,26 @@ ESPECIFICAR BIEN QUÉ TECNOLOGÍAS VAMOS A USAR
 
 ## Functional Requirements
 
+## Background Research
+
+## Story Mapping
+
+## Backlog
+
+## Sprint 1 Planning
+
+# Architecture design
+
+## Scope
+
+## System Dimensions and Non-Functional Requirements
+
+## Domain modeling
+
+## Description of components
+
+## System component diagram
+
+## Prototype
+
+## Prototype testing
