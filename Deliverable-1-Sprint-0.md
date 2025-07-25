@@ -18,9 +18,9 @@ This system enhances the visitor experience with interactive communication and p
 
 | Name                        | Email (EAFIT)    | Role      |
 |-----------|-----------                  |-----------|
-| Daniel Santana Meza         | dlondonop3   |  ?   |
+| Daniel Santana Meza         | ?   |  ?   |
 | Juan José Jara Calle        | ?   | ?   |
-| David Londoño Palacio       | ?   | ?   |
+| David Londoño Palacio       | dlondonop3   | ?   |
 | Sebastián Andrés Uribe Ruíz | ?   | ?   |
 
 ## 3. Types of Users and System Components
