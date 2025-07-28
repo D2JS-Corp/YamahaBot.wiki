@@ -95,27 +95,17 @@ In that order, the software we're going to develop:
 
 Must have (Critical core functionality – MVP)
 
-*     The system must convert spoken input into text (STT) from a visitor through the tablet interface.
-
-*     The system must use a language model (LLM) to generate a relevant, context-aware response based on the transcribed question.
-
-*     The system must convert the response text into spoken output (TTS) using synthesized voice.
-
-*     The robot must send its real-time location and status to the admin dashboard via MQTT.
-
-*     The admin dashboard must allow modifying the robot's route and sending updates through MQTT.
-
-*     The tablet interface must display the robot’s response visually, in addition to spoken output.
-
-*     The system must log all interactions including timestamp, location, question, and response.
-
-*     The system must operate in a static environment (fixed museum map, fixed interaction location).
-
-*     The robot must respond to location trigger to start listening.
-
-*     The system must support at least Spanish.
-
-*     The system must allow the robot to provide exhibit-specific answers based on current location.
+* The system must convert spoken input into text (STT) from a visitor through the tablet interface.
+* The system must use a language model (LLM) to generate a relevant, context-aware response based on the transcribed question.
+* The system must convert the response text into spoken output (TTS) using synthesized voice.
+* The robot must send its real-time location and status to the admin dashboard via MQTT.
+* The admin dashboard must allow modifying the robot's route and sending updates through MQTT.
+* The tablet interface must display the robot’s response visually, in addition to spoken output.
+* The system must log all interactions including timestamp, location, question, and response.
+* The system must operate in a static environment (fixed museum map, fixed interaction location).
+* The robot must respond to location trigger to start listening.
+* The system must support at least Spanish.
+* The system must allow the robot to provide exhibit-specific answers based on current location.
 
 Should have (Important, but not critical for MVP)
 
