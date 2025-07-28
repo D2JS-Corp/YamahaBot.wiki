@@ -42,23 +42,23 @@ This system enhances the visitor experience with interactive communication and p
 **Hardware**
 
 Component Specification / Version
-**Main Controller** NVIDIA Jetson Orin Nano
+* **Main Controller** NVIDIA Jetson Orin Nano
 
-**LiDAR** RPLIDAR-A1
+* **LiDAR** RPLIDAR-A1
 
-**Depth Camera** OAK-D-PRO
+* **Depth Camera** OAK-D-PRO
 
-**Simulation Environment** Gazebo + RViz
+* **Simulation Environment** Gazebo + RViz
 
-**Robotic platform** TurtleBot 4 Standar
+* **Robotic platform** TurtleBot 4 Standar
 
-**Wireless Communication** Wi-Fi + MQTT for IoT integration
+* **Wireless Communication** Wi-Fi + MQTT for IoT integration
 
-**Visitors interaction** Tablet
+* **Visitors interaction** Tablet
 
-**Exhibition Identification** RFID Reader M7E-HECTO
+* **Exhibition Identification** RFID Reader M7E-HECTO
 
-**Human Detection** Rd-03D mmWave Sensor
+* **Human Detection** Rd-03D mmWave Sensor
 
 **Software:**
 
