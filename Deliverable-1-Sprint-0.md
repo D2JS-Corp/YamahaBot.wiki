@@ -141,6 +141,47 @@ Could have (Nice to have, lower priority or for future releases)
 
 ## Background Research
 
+1. Nuseum (Interactive AI Audioguide)
+
+    Access: Web-based, no download required
+    [arXiv](https://arxiv.org/abs/1607.04763)
+    [Architectural Digest+12Dreambridge+12Tailbox AI+12](https://dreambridge.global/museum-app/en/)
+    [arXiv+1Chron+1](https://arxiv.org/abs/2403.15151)
+
+    Description: shows interactive question interface and suggested follow-up topics
+
+    Differentiator:
+        Visitor-facing chatbot via smartphone
+        Personalized Q&A and topic suggestions
+        - No robot integration or location-based navigation control
+
+2. amuseapp (Virtual Guide Chatbot + Smart Audio Guide)
+
+    Access: Website and app for cultural venues/heavy usage at Italian museums
+    [nuseum](https://www.nuseum.ai/)
+    [Wikipedia](https://en.wikipedia.org/wiki/Be_My_Eyes)
+    [Invisiblestudio+3amuseapp+3amuseapp+3](https://amuseapp.art/en/funzionalita/virtual-guide-chatbot/)
+
+    Screenshots: interfaces for AI chatbot answering real-time visitor questions; multilingual menu; summary analytics dashboard for admins
+
+    Differentiator:
+        Chatbot interacts with visitors in real time
+        Multilingual, audio-based guide
+        - No mobile robot component, no path editing or MQTT data exchange
+
+3. MuseAIm (Pacific Science Center Chatbot)
+
+    Access: Open source agent on GitHub
+    [amuseapp](https://amuseapp.art/en/museums/)
+
+    Screenshots: chat UI, exhibit-specific dialog, playful persona
+
+    Differentiator:
+        Exhibit-specific knowledge and playful personality
+        Context-aware based on exhibit type or user profile
+        - Doesn't integrate with robot navigation or admin dashboard
+
+
 ## Story Mapping
 
 ## Backlog
