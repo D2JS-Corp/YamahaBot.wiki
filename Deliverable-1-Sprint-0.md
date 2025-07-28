@@ -109,25 +109,18 @@ Must have (Critical core functionality – MVP)
 
 Should have (Important, but not critical for MVP)
 
-    The admin dashboard should display a live map showing the robot’s current position and path.
-
-    The tablet should support accessibility options like large fonts or subtitles.
-
-    The admin should be able to view system status (e.g., battery level, connection strength) from the dashboard.
-
-    The system should be able to detect noise levels and adapt STT sensitivity accordingly.
-
-    The admin should be able to configure/update the language model or knowledge base used.
+* The admin dashboard should display a live map showing the robot’s current position and path.
+* The tablet should support accessibility options like large fonts or subtitles.
+* The admin should be able to view system status (e.g., battery level, connection strength) from the dashboard.
+* The system should be able to detect noise levels and adapt STT sensitivity accordingly.
+* The admin should be able to configure/update the language model or knowledge base used.
 
 Could have (Nice to have, lower priority or for future releases)
 
-    The system could allow users to select preferred language at the start of interaction.
-
-    The robot could be able to identify repeat visitors and adapt interactions accordingly (via QR badge or voice fingerprinting).
-
-    The dashboard could send alerts to the admin if the robot goes off-path or loses connection.
-
-    The system could summarize and visualize the most common visitor questions in analytics.
+* The system could allow users to select preferred language at the start of interaction.
+* The robot could be able to identify repeat visitors and adapt interactions accordingly (via QR badge or voice fingerprinting).
+* The dashboard could send alerts to the admin if the robot goes off-path or loses connection.
+* The system could summarize and visualize the most common visitor questions in analytics.
 
 ## Background Research
 
