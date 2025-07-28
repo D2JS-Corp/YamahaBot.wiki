@@ -30,7 +30,7 @@ This system enhances the visitor experience with interactive communication and p
 **Museum Visitor**
 
 * Profile: General public with no technical knowledge.
-* Interaction: Asks questions to the robot and receives verbal answers. 
+* Interaction: The robot should talk about museum and then asks questions to the robot and receives verbal answers. 
 
 **System Administrator**
 
@@ -41,7 +41,16 @@ This system enhances the visitor experience with interactive communication and p
 
 **Hardware**
 
-PONER EL HARDWARE
+Component Specification / Version
+**Main Controller** NVIDIA Jetson Orin Nano
+**LiDAR** RPLIDAR-A1
+**Depth Camera** OAK-D-PRO
+**Simulation Environment** Gazebo + RViz
+**Robotic platform** TurtleBot 4 Standar
+**Wireless Communication** Wi-Fi + MQTT for IoT integration
+**Visitors interaction** Tablet
+**Exhibition Identification** RFID Reader M7E-HECTO
+**Human Detection** Rd-03D mmWave Sensor
 
 **Software:**
 
