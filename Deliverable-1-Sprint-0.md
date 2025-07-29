@@ -192,7 +192,67 @@ Could have (Nice to have, lower priority or for future releases)
 
 ## Scope
 
+The scope of this MVP focuses on implementing the core functionalities required for a functional prototype of the intelligent museum guide robot. While the complete solution envisions a fully autonomous robot capable of dynamic interaction, indoor navigation, and comprehensive data analysis, the MVP will concentrate on the following key aspects:
+
+1. Audio Interaction Pipeline: Integrating a basic conversational system using Speech-to-Text (STT), a Large Language Model (LLM), and Text-to Speech (TTS) to allow the robot to understand and respond to visitors’ questions about the motorcycles.
+
+2. Web Interface for Interaction: Deploying a simple web application on the robot's embedded tablet to capture audio and display visual content.
+
+3. MQTT Communication: Establishing a real-time communication channel between the robot and the admin system using the MQTT protocol for sending and receiving operational data.
+
+4. Admin Dashboard (Basic): Developing a lightweight dashboard to visualize the robot’s route and allow manual editing of its path.
+
+5. Static Environment Operation: Ensuring all functionality works within a fixed, pre-mapped museum space (no dynamic navigation or obstacle avoidance for this phase).
+
+This MVP will serve as a foundation for future development phases, which may include advanced navigation, improved AI interaction, autonomous behavior, and multilingual support.
+
 ## System Dimensions and Non-Functional Requirements
+
+### System Dimensions
+
+The system will operate in a static indoor environment (the Yamaha museum), where the layout and number of users are relatively stable and predictable.
+
+**Expected Users:**
+
+* Visitors: Up to 30–50 users per hour during peak museum hours.
+
+* Admin Users: 1–2 administrators managing the dashboard concurrently.
+
+**Expected System Load:**
+
+* Speech interactions: Up to 1–2 audio requests per minute.
+
+* MQTT messages: Robot will publish status updates and telemetry every 2–5 seconds. Expected throughput: ~10–30 messages/min.
+
+* Dashboard access: Occasional queries or edits (1–3 per minute during admin activity).
+
+**Response Time Goals:**
+
+* Speech-to-response latency: Less than 3 seconds per interaction.
+
+* Dashboard updates: Real-time or under 1 second for MQTT-based updates.
+
+**Availability Context:**
+
+* The system is expected to run during museum hours only (e.g., 8 hours/day).
+
+* No 24/7 uptime required in the MVP phase.
+
+### Non-Functional Requirements
+
+### Non-Functional Requirements
+
+| Category        | Requirement                                                                                           |
+|-----------------|-------------------------------------------------------------------------------------------------------|
+| **Performance** | Response to user input (voice interaction) must be processed within 3 seconds.                        |
+| **Scalability** | The system is designed for single-robot operation, with future support for scaling to multiple robots.|
+| **Reliability** | The system should be able to recover from minor errors (e.g., MQTT disconnection).                    |
+| **Security**    | Only authenticated admins can access and modify robot routes through the dashboard.                   |
+| **Usability**   | The interface should be intuitive for non-technical users, especially for museum staff and visitors.  |
+| **Accessibility** | Interface should be usable on touch screens with clear icons and large text. Future versions may consider voice commands for admin. |
+| **Maintainability** | Modular codebase and containerized services (if applicable) to support easy updates and maintenance. |
+| **Localization** | MVP will support a single language (Spanish or English), with the potential for multilingual support in future iterations. |
+
 
 ## Domain modeling
 
