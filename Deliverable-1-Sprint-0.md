@@ -18,7 +18,7 @@ This system enhances the visitor experience with interactive communication and p
 
 | Name                        | Email (EAFIT)    | Role      |
 |-----------|-----------                  |-----------|
-| Daniel Santana Meza         | ?   |  ?   |
+| Daniel Santana Meza         | dsantanam   |  ?   |
 | Juan José Jara Calle        |   | ?   |
 | David Londoño Palacio       | dlondonop3   | ?   |
 | Sebastián Andrés Uribe Ruíz | sauriber2   | ?   |
