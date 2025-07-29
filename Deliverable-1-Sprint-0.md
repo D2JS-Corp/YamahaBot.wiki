@@ -281,7 +281,7 @@ The following are the main entities that define the business domain and the prop
 | **Route**       | A defined set of waypoints or commands representing the robot's movement path. |
 | **LogEntry**    | Records of interactions or system events for monitoring and debugging.      |
 
-![Sin título](https://github.com/user-attachments/assets/371860de-cb3d-4ac8-9709-3865eaf8a173)
+![Sin título(1)](https://github.com/user-attachments/assets/72720ee9-6e6d-4ad5-9069-b8b35fc653d1)
 
 ## Description of components
 
