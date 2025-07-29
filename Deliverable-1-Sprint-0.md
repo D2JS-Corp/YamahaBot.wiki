@@ -277,6 +277,19 @@ The following are the main entities that define the business domain and the prop
 
 ## Description of components
 
+| **Component**         | **Description**                                                                                                                                     | **Technologies**                                                                 |
+|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| **Tablet Interface**  | Captures the visitor's voice input and displays visual content (e.g., motorcycle images, info, routes).                                            | HTML/CSS/JS, React (Frontend), Web Audio API                                    |
+| **SpeechModule**      | Handles Speech-to-Text (STT) and Text-to-Speech (TTS) to process user input and synthesize robot responses.                                       | OpenAI Whisper (STT), gTTS / ElevenLabs (TTS), Python                           |
+| **LLMService**        | Receives the transcribed input and generates a context-aware response using an LLM.                                                               | OpenAI GPT-4, FastAPI (API interface), Python                                   |
+| **AudioRequest Manager** | Handles creation, forwarding, and tracking of user voice requests and their responses.                                                        | Python (REST service), Queue system (async handling with Celery or threading)   |
+| **Robot Controller**  | Central unit that handles route execution, audio playback, and interaction with the tablet and MQTT.                                               | ROS (Robot Operating System), Python                                            |
+| **MQTT Broker**       | Manages real-time communication between the robot and the dashboard (bi-directional).                                                             | Eclipse Mosquitto (MQTT broker), MQTT.js / Paho MQTT                            |
+| **Admin Dashboard**   | Web-based interface that allows admins to monitor robot status, edit routes, and review logs.                                                     | Django (Backend), React (Frontend), PostgreSQL (DB), WebSockets (live updates)  |
+| **Route Manager**     | Manages the predefined movement paths the robot can follow through the museum.                                                                    | Django Models, GeoJSON / Path representation in PostgreSQL                      |
+| **Log System**        | Collects and stores all interaction logs, system errors, and route history for analysis and debugging.                                             | Django Logging, PostgreSQL, optional integration with ELK Stack                 |
+
+
 ## System component diagram
 
 ## Prototype
