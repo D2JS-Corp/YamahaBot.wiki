@@ -253,8 +253,27 @@ The system will operate in a static indoor environment (the Yamaha museum), wher
 | **Maintainability** | Modular codebase and containerized services (if applicable) to support easy updates and maintenance. |
 | **Localization** | MVP will support a single language (Spanish or English), with the potential for multilingual support in future iterations. |
 
-
 ## Domain modeling
+
+The following are the main entities that define the business domain and the proposed solution for the smart museum guide robot:
+
+### Main Entities
+
+| Entity          | Description                                                                 |
+|-----------------|-----------------------------------------------------------------------------|
+| **Visitor**     | A museum guest who interacts with the robot through spoken questions.       |
+| **AdminUser**   | Authorized personnel who access the dashboard to monitor and edit the robot’s route. |
+| **Robot**       | A mobile hardware platform that receives commands and responds via TTS.     |
+| **Tablet**      | The embedded device used to capture visitor audio and display visual content. |
+| **AudioRequest**| Represents each voice interaction initiated by the visitor.                 |
+| **SpeechModule**| Handles STT (speech-to-text) and TTS (text-to-speech) processes.            |
+| **LLMService**  | Service that receives text and generates contextual responses using AI.     |
+| **MQTTBroker**  | Message broker responsible for exchanging data between the robot and dashboard. |
+| **Dashboard**   | Web interface used by the admin to visualize, configure, and update the robot’s behavior. |
+| **Route**       | A defined set of waypoints or commands representing the robot's movement path. |
+| **LogEntry**    | Records of interactions or system events for monitoring and debugging.      |
+
+![Sin título](https://github.com/user-attachments/assets/371860de-cb3d-4ac8-9709-3865eaf8a173)
 
 ## Description of components
 
