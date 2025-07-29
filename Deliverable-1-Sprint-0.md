@@ -184,9 +184,17 @@ Could have (Nice to have, lower priority or for future releases)
 
 ## Story Mapping
 
+The user story mapping was made in Miro, click <a href="https://miro.com/app/board/uXjVJZ5el_4=/?share_link_id=711723133794" target="_blank">here</a> to go.
+
 ## Backlog
 
+The Backlog was made in GitHub Projects, click <a href="https://github.com/users/SebasUr/projects/8" target="_blank">here</a> to go.
+
 ## Sprint 1 Planning
+
+```bash
+TO BE DEFINED
+```
 
 # Architecture design
 
