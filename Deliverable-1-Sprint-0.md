@@ -121,12 +121,12 @@ Must have (Critical core functionality – MVP)
 * The admin dashboard must display a map showing the robot’s current position and path.
 * The system must allow the robot to provide exhibit-specific answers based on current location.
 * The admin must be able to view system status and robot data (e.g., battery level, connection strength) from the dashboard.
+* The dashboard must send alerts to the admin if the robot goes off-path or loses connection.
 
 Should have (Important, but not critical for MVP)
 
 * The system should log all interactions including timestamp, location, question, and response.
 * The tablet interface should display the robot’s response visually, in addition to spoken output.
-* The dashboard should send alerts to the admin if the robot goes off-path or loses connection.
 * The system should be able to detect noise levels and adapt STT sensitivity accordingly.
 * The admin should be able to configure/update the language model or knowledge base used.
 * The admin dashboard should allow modifying the robot's route and sending updates through MQTT.
@@ -206,13 +206,13 @@ The Backlog was made in GitHub Projects, click <a href="https://github.com/users
 
 The scope of this MVP focuses on implementing the core functionalities required for a functional prototype of the intelligent museum guide robot. While the complete solution envisions a fully autonomous robot capable of dynamic interaction, indoor navigation, and comprehensive data analysis, the MVP will concentrate on the following key aspects:
 
-1. Audio Interaction Pipeline: Integrating a basic conversational system using Speech-to-Text (STT), a Large Language Model (LLM), and Text-to Speech (TTS) to allow the robot to understand and respond to visitors’ questions about the motorcycles.
+1. Audio Interaction Pipeline: Integrating a basic conversational system using Speech-to-Text (STT), a Large Language Model (LLM), and Text-to Speech (TTS) to allow the robot to understand and respond to visitors’ questions about the motorcycles and museum.
 
 2. Web Interface for Interaction: Deploying a simple web application on the robot's embedded tablet to capture audio and display visual content.
 
-3. MQTT Communication: Establishing a real-time communication channel between the robot and the admin system using the MQTT protocol for sending and receiving operational data.
+3. MQTT Communication: Establishing a real-time communication channel between the robot and the admin system using the MQTT protocol for sending and receiving operational robot data.
 
-4. Admin Dashboard (Basic): Developing a lightweight dashboard to visualize the robot’s route and allow manual editing of its path.
+4. Admin Dashboard: Developing a dashboard to visualize the robot’s route, data of sensors and actuators, and battery / component status with a log of that information.
 
 5. Static Environment Operation: Ensuring all functionality works within a fixed, pre-mapped museum space (no dynamic navigation or obstacle avoidance for this phase).
 
