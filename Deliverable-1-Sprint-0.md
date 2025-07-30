@@ -310,7 +310,7 @@ Red printed is what we're going to develop.
 ## System component diagram
 
 ## Prototype
-
+![Prototype in Figma](https://www.figma.com/design/WMbf41VUEy5KtcHKXCQw9U/Yamaha-museum-Bot?node-id=0-1&t=96rI8JHbwe3e6ITB-1)
 ## Component diagram
 ![Component Diagram](https://i.ibb.co/cKZP6sjT/Captura-de-pantalla-2025-07-30-205416.png)
 
