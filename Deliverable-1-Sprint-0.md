@@ -94,7 +94,7 @@ Component Specification / Version
 
 | Term                      | Definition                                                                 |
 |---------------------------|----------------------------------------------------------------------------|
-| IoT (Internet of Things) | A network of interconnected physical devices embedded with sensors, software, and other technologies that collect and exchange data over the internet. |
+| **IoT** (Internet of Things) | A network of interconnected physical devices embedded with sensors, software, and other technologies that collect and exchange data over the internet. |
 | **STT** (Speech-to-Text)  | Converts spoken audio into written text.                                  |
 | **TTS** (Text-to-Speech)  | Converts written responses into synthesized speech.                       |
 | **LLM** (Large Language Model) | A powerful AI model that generates contextual responses based on input text. |
