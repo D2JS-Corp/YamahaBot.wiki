@@ -301,6 +301,9 @@ The following are the main entities that define the business domain and the prop
 | **Route Manager**     | Manages the predefined movement paths the robot can follow through the museum.                                                                    | ROS                     |
 | **Log System**        | Collects and stores all interaction logs, system errors, and route history for analysis and debugging.                                             | Filesystem logs |
 
+## General Architecture Diagram
+
+![Untitled](https://github.com/user-attachments/assets/47fae187-a07f-4ab6-8fc9-db293fd381aa)
 
 ## System component diagram
 
