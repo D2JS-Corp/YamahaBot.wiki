@@ -191,9 +191,14 @@ The Backlog was made in GitHub Projects, click <a href="https://github.com/users
 
 ## Sprint 1 Planning
 
-```bash
-TO BE DEFINED
-```
+| **US Name**                               | **Description**                                                                                                            | **Task**                                                                                                        | **Acceptance Criteria**                                                         | **Effor (Fibonacci)** |
+|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|-----------------------|
+| Load tablet in visitor mode automatically | As a visitor, I want the tablet to automatically open in visitor mode so I can interact with the robot without logging in. | Setup visitor mode as default, Lock out admin controls, Auto-launch browser/app                                 | No login screen appears, Visitor mode interface loads automatically             | 3                     |
+| Generate response using LLM               | As a visitor, I want the robot to understand and generate a relevant response to my question.                              | Connect LLM or QA engine, Send transcribed question and exhibit context, Return a response in selected language | 90% of responses are coherent and on-topic, Response appears within 3 seconds   | 5                     |
+| Display response visually on tablet       | As a visitor, I want to see the response as text so I can read along or catch missed words.                                | Create response UI component, Sync with TTS playback, Style for readability                                     | Response shows simultaneously with audio, Text is properly aligned and readable | 3                     |
+| Login as admin and access dashboard       | As an admin, I want to securely log in so that I can access robot controls and data.                                       | Add login form, Implement token/session-based auth, Restrict access by role                                     | Only admins see admin features, Session expires after inactivity                | 2                     |
+| Show live robot data                      | As an admin, I want to see the robot's system status and data so I can monitor its health.                                 | Parse MQTT status data, Display battery, CPU, network, Update in near real time                                 | All data updates within 3 seconds, Color indicators reflect health state        | 3                     |
+| Enable MQTT-based data flow from robot    | As a system, I want to send robot data via MQTT so that the dashboard and tablet stay updated.                             | Define MQTT topics, Send periodic updates, Handle connection failures                                           | Data received with <1s delay, No missed messages during normal use              | 3                     |
 
 # Architecture design
 
