@@ -1,3 +1,5 @@
-Integrator Project 2
+Welcome to the official documentation for the Museum-Robot project, developed as part of the Integrative Project 2 course in the Computer Science undergraduate program at EAFIT University (Colombia).
+
+This wiki provides detailed and structured information about the development of the project, which is a software development for a museum robot project for Yamaha, including deliverables, progress updates, and key decisions made throughout each sprint. It serves as a collaborative record of the design, integration, and evolution of the system. :)
 
 [Deliverable 1 Sprint 0](Deliverable-1-Sprint-0)
