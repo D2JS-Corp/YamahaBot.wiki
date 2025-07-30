@@ -18,10 +18,10 @@ This system enhances the visitor experience with interactive communication and p
 
 | Name                        | Email (EAFIT)    | Role      |
 |-----------|-----------                  |-----------|
-| Daniel Santana Meza         | dsantanam   |  ?   |
-| Juan José Jara Calle        | jjjarac  | ?   |
-| David Londoño Palacio       | dlondonop3   | ?   |
-| Sebastián Andrés Uribe Ruíz | sauriber2   | ?   |
+| Daniel Santana Meza         | dsantanam   |  Developer   |
+| Juan José Jara Calle        | jjjarac  | Architect |
+| David Londoño Palacio       | dlondonop3   | Scroll Master |
+| Sebastián Andrés Uribe Ruíz | sauriber2   | SCRUM Master |
 
 ## 3. Types of Users and System Components
 
