@@ -298,7 +298,7 @@ The following are the main entities that define the business domain and the prop
 | **Robot Controller**  | Central unit that handles route execution, audio playback, and interaction with the tablet and MQTT.                                               | ROS (Robot Operating System), Python                                            |
 | **MQTT Broker**       | Manages real-time communication between the robot and the dashboard (bi-directional).                                                             | Eclipse Mosquitto (MQTT broker), MQTT.js / Paho MQTT                            |
 | **Admin Dashboard**   | Web-based interface that allows admins to monitor robot status, edit routes, and review logs.                                                     | FastAPI (Backend), React (Frontend), PostgreSQL (DB), WebSockets (live updates)  |
-| **Route Manager**     | Manages the predefined movement paths the robot can follow through the museum.                                                                    | PENDIENTE                     |
+| **Route Manager**     | Manages the predefined movement paths the robot can follow through the museum.                                                                    | ROS                     |
 | **Log System**        | Collects and stores all interaction logs, system errors, and route history for analysis and debugging.                                             | PENDIENTE PostgreSQL, optional integration with ELK Stack                 |
 
 
