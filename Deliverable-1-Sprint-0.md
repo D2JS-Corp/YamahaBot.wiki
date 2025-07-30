@@ -311,4 +311,7 @@ Red printed is what we're going to develop.
 
 ## Prototype
 
+## Component diagram
+![Descripción opcional](https://i.ibb.co/cKZP6sjT/Captura-de-pantalla-2025-07-30-205416.png)
+
 ## Prototype testing
