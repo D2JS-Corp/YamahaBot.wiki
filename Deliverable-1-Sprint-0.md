@@ -305,6 +305,8 @@ The following are the main entities that define the business domain and the prop
 
 ![Untitled](https://github.com/user-attachments/assets/47fae187-a07f-4ab6-8fc9-db293fd381aa)
 
+![ArchByUs](https://github.com/user-attachments/assets/a52d700b-940d-442d-b4d2-c720b260f2c6)
+Red printed is what we're going to develop.
 ## System component diagram
 
 ## Prototype
