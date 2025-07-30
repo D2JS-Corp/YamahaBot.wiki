@@ -3,14 +3,14 @@
 ## 1. Problem Description and Proposed Solution
 
 ### Problem
-At the Yamaha museum, visitors frequently have questions about the motorcycles on display including their features, history, and technical specifications. Currently, a Yamaha employee is responsible for guiding visitors and answering these questions, which interrupts their primary job. To address this issue, MSc. Andrés Arteaga has taken charge of designing and building a museum guide robot, with a focus on the hardware. While the hardware is still under development, there is currently no interactive software solution that provides personalized responses to visitors or allows the monitoring and control of the robot’s behavior during guided tours.
+At the Yamaha museum, visitors frequently have questions about the motorcycles on display including their features, history, and technical specifications. Currently, a Yamaha employee is responsible for guiding visitors and answering these questions, which interrupts their primary job. To address this issue, MSc. Andrés Arteaga has taken charge of designing and building a museum guide robot, with a focus on the hardware. While the hardware is still under development, there is currently no interactive software solution that provides personalized responses to visitors or allows the IoT monitoring and control of the robot’s behavior during guided tours.
 
 ### Proposed Solution
 We propose developing a software system that controls and integrates a smart robot capable of interacting with visitors using Natural Language Processing (Speech-to-Text, Large Language Model, Text-to-Speech). The solution 
 
 * A web interface displayed on a tablet embedded in the robot that collects audio.
-* An integrated backend in charge of handle the STT, a local LLM and TTS.
-* Real-time communication using the MQTT for providing an admin dashboard to monitor the robot's path, data and modify it.
+* An integrated backend in charge of handle the NLP Pipeline STT, a local LLM and TTS.
+* Real-time communication using the MQTT for providing an admin IoT dashboard to monitor the robot's path, data and modify it.
 
 This system enhances the visitor experience with interactive communication and provides museum staff with tools to manage and improve the robot's behavior.
 
@@ -62,12 +62,10 @@ Component Specification / Version
 
 **Software:**
 
-* STT / LLM / TTS pipeline for language processing.
-* MQTT Broker for real-time messaging.
-* Web dashboard for admin control.
-* Robot interface for user interaction and audio transmission.
-
-ESPECIFICAR BIEN QUÉ TECNOLOGÍAS VAMOS A USAR
+* STT / LLM / TTS pipeline for language processing. Possibly tools as videosdk, pipecat. LLaMA, Whisper, etc.
+* MQTT Broker for real-time messaging. Mosquito
+* Web IoT dashboard for admin control: Sensors, Actuators. Light backend with FastAPI or Flask.
+* Robot interface for user interaction and audio transmission. Frontend with React
 
 ## 4. User Interaction Flow
 
@@ -88,14 +86,15 @@ ESPECIFICAR BIEN QUÉ TECNOLOGÍAS VAMOS A USAR
 
 * The admin accesses the dashboard from a web browser.
 * Views robot’s current route and interaction data.
-* Modifies the robot’s route via a visual editor.
-* Sends new path/configuration to the robot via MQTT.
+* Watch the robot’s route, sensor, actuators, battery and status of the robot in the web.
+* Sends new configuration to the robot via MQTT.
 * Reviews interaction logs or session history.
 
 ## Glossary of Key Terms
 
 | Term                      | Definition                                                                 |
 |---------------------------|----------------------------------------------------------------------------|
+| IoT (Internet of Things) | A network of interconnected physical devices embedded with sensors, software, and other technologies that collect and exchange data over the internet. |
 | **STT** (Speech-to-Text)  | Converts spoken audio into written text.                                  |
 | **TTS** (Text-to-Speech)  | Converts written responses into synthesized speech.                       |
 | **LLM** (Large Language Model) | A powerful AI model that generates contextual responses based on input text. |
@@ -115,28 +114,28 @@ Must have (Critical core functionality – MVP)
 * The system must convert spoken input into text (STT) from a visitor through the tablet interface.
 * The system must use a language model (LLM) to generate a relevant, context-aware response based on the transcribed question.
 * The system must convert the response text into spoken output (TTS) using synthesized voice.
-* The robot must send its real-time location and status to the admin dashboard via MQTT.
-* The admin dashboard must allow modifying the robot's route and sending updates through MQTT.
-* The tablet interface must display the robot’s response visually, in addition to spoken output.
-* The system must log all interactions including timestamp, location, question, and response.
+* The robot must send its real-time location and robot data to the admin dashboard via MQTT.
 * The system must operate in a static environment (fixed museum map, fixed interaction location).
-* The robot must respond to location trigger to start listening.
+* The robot must respond to location or voice trigger to start listening.
 * The system must support at least Spanish.
+* The admin dashboard must display a map showing the robot’s current position and path.
 * The system must allow the robot to provide exhibit-specific answers based on current location.
+* The admin must be able to view system status and robot data (e.g., battery level, connection strength) from the dashboard.
 
 Should have (Important, but not critical for MVP)
 
-* The admin dashboard should display a live map showing the robot’s current position and path.
-* The tablet should support accessibility options like large fonts or subtitles.
-* The admin should be able to view system status (e.g., battery level, connection strength) from the dashboard.
+* The system should log all interactions including timestamp, location, question, and response.
+* The tablet interface should display the robot’s response visually, in addition to spoken output.
+* The dashboard should send alerts to the admin if the robot goes off-path or loses connection.
 * The system should be able to detect noise levels and adapt STT sensitivity accordingly.
 * The admin should be able to configure/update the language model or knowledge base used.
+* The admin dashboard should allow modifying the robot's route and sending updates through MQTT.
 
 Could have (Nice to have, lower priority or for future releases)
 
 * The system could allow users to select preferred language at the start of interaction.
 * The robot could be able to identify repeat visitors and adapt interactions accordingly (via QR badge or voice fingerprinting).
-* The dashboard could send alerts to the admin if the robot goes off-path or loses connection.
+* The tablet could support accessibility options like large fonts or subtitles.
 * The system could summarize and visualize the most common visitor questions in analytics.
 
 ## Background Research
