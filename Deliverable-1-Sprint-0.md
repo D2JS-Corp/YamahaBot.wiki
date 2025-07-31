@@ -20,7 +20,7 @@ This system enhances the visitor experience with interactive communication and p
 |-----------|-----------                  |-----------|
 | Daniel Santana Meza         | dsantanam   |  Developer   |
 | Juan José Jara Calle        | jjjarac  | Architect |
-| David Londoño Palacio       | dlondonop3   | Scroll Master |
+| David Londoño Palacio       | dlondonop3   | UX/UI |
 | Sebastián Andrés Uribe Ruíz | sauriber2   | SCRUM Master |
 
 ## 3. Types of Users and System Components
