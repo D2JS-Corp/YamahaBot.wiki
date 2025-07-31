@@ -307,11 +307,10 @@ The following are the main entities that define the business domain and the prop
 
 ![ArchByUs](https://github.com/user-attachments/assets/a52d700b-940d-442d-b4d2-c720b260f2c6)
 Red printed is what we're going to develop.
-## System component diagram
 
 ## Prototype
 You can check the prototype here: [Prototype in Figma](https://www.figma.com/design/WMbf41VUEy5KtcHKXCQw9U/Yamaha-museum-Bot?node-id=0-1&t=96rI8JHbwe3e6ITB-1)
-## Component diagram
+## System Component diagram
 ![Component Diagram](https://i.ibb.co/cKZP6sjT/Captura-de-pantalla-2025-07-30-205416.png)
 
 ## Prototype testing
