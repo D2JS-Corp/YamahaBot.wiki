@@ -8,9 +8,10 @@ At the Yamaha museum, visitors frequently have questions about the motorcycles o
 ### Proposed Solution
 We propose developing a software system that controls and integrates a smart robot capable of interacting with visitors using Natural Language Processing (Speech-to-Text, Large Language Model, Text-to-Speech). The solution 
 
+* Real-time communication using the MQTT for providing an admin IoT dashboard to monitor the robot's path,data and modify it.
 * A web interface displayed on a tablet embedded in the robot that collects audio.
 * An integrated backend in charge of handle the NLP Pipeline STT, a local LLM and TTS.
-* Real-time communication using the MQTT for providing an admin IoT dashboard to monitor the robot's path, data and modify it.
+
 
 This system enhances the visitor experience with interactive communication and provides museum staff with tools to manage and improve the robot's behavior.
 
