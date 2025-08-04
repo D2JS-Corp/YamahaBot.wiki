@@ -135,7 +135,7 @@ Should have (Important, but not critical for MVP)
 Could have (Nice to have, lower priority or for future releases)
 
 * The system could allow users to select preferred language at the start of interaction.
-* The robot could be able to identify repeat visitors and adapt interactions accordingly (via QR badge or voice fingerprinting).
+* The robot could be able to identify repeat visitors or questions and adapt interactions accordingly.
 * The tablet could support accessibility options like large fonts or subtitles.
 * The system could summarize and visualize the most common visitor questions in analytics.
 
@@ -184,7 +184,7 @@ Could have (Nice to have, lower priority or for future releases)
 
 ## Story Mapping
 
-The user story mapping was made in Miro, click <a href="https://miro.com/app/board/uXjVJZ5el_4=/?share_link_id=711723133794" target="_blank">here</a> to go.
+The user story mapping was made in MIRO, click <a href="https://miro.com/app/board/uXjVJZ5el_4=/?share_link_id=711723133794" target="_blank">here</a> to go.
 
 ## Backlog
 
