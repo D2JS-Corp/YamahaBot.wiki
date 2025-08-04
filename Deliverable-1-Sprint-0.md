@@ -215,7 +215,7 @@ The scope of this MVP focuses on implementing the core functionalities required 
 
 4. Admin Dashboard: Developing a dashboard to visualize the robot’s route, data of sensors and actuators, and battery / component status with a log of that information.
 
-5. Static Environment Operation: Ensuring all functionality works within a fixed, pre-mapped museum space (no dynamic navigation or obstacle avoidance for this phase).
+5. Static Environment Operation: Ensuring all functionality works within a fixed, pre-mapped museum space. This pre-mapped environment allows the robot to accurately identify its location and determine which exhibition it should present, enabling it to deliver appropriate information and subsequently receive and answer visitor questions.
 
 This MVP will serve as a foundation for future development phases, which may include advanced navigation, improved AI interaction, autonomous behavior, and multilingual support.
 
