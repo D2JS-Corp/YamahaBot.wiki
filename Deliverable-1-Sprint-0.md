@@ -315,3 +315,4 @@ You can check the prototype here: [Prototype in Figma](https://www.figma.com/des
 ![Component Diagram](https://i.ibb.co/cKZP6sjT/Captura-de-pantalla-2025-07-30-205416.png)
 
 ## Prototype testing
+![Prototype test](https://github.com/user-attachments/assets/144a411d-382a-40cb-92d0-f6db42c49c80)
