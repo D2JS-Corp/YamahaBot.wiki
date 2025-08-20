@@ -1,6 +1,6 @@
 ## June 25
 
-We had a kickoff meeting with the Project Manager, who shared the overall project overview, scope, and introduced the sponsors (Yamaha). It was also our first official team presentation.
+We had a kickoff meeting with the Project Manager (David), who shared the overall project overview, scope, and introduced the sponsors (Yamaha). It was also our first official team presentation.
 
 ## June 30
 
