@@ -74,6 +74,61 @@ Innovation: Harnessing AI and engineering to solve real-world challenges.
 Collaboration: Leveraging diverse technical skills to build a unified system.
 Accessibility: Designing user-friendly and inclusive solutions for a broad audience
 
+# Market Analysis
+
+## Market Research
+According to ICOM (International Council of Museums), there are over 95,000 museums worldwide with increasing demand for digital and interactive experiences.
+Visitor expectations are evolving toward personalized, tech-driven cultural experiences, especially among younger audiences.
+
+# Market Segmentation
+
+**Primary Segment:** Large cultural institutions with international reach (e.g., Yamaha Museum, company-owned museums, national museums).
+
+**Secondary Segment:** Medium-sized museums, art galleries, and science centers seeking affordable visitor interaction tools.
+
+**Tertiary Segment:** Non-museum spaces such as corporate showrooms, universities, and cultural events.
+
+## Target Customers
+
+**Demographics:** Cultural institutions aiming to modernize visitor experiences.
+
+**Needs**: Cost-effective automation, improved visitor satisfaction, reduced staff workload.
+
+**Behavioral Insight:** Institutions increasingly invest in AI-driven engagement to remain competitive and relevant to tech-savvy audiences.
+
+## Competitor Analysis
+
+* Nuseum (app-based guides): Strong in content delivery, but lacks physical presence.
+* amuseapp: Cost-effective, but limited personalization.
+* MuseAIm: Offers chatbot-style interaction, but not embodied.
+
+**Our Competitive Edge:** Only solution combining AI-driven dialogue, robotic embodiment, and IoT monitoring.
 
 
+# 4. Product or Service
+## Product Description
+
+**Museum Robot:** Autonomous assistant equipped with microphone, speakers, and display interface.
+
+### Key Features:
+
+Speech-to-Text (STT) → NLP (LLM) → Text-to-Speech (TTS) pipeline. Also a VAD analyzer to activate the pipeline.
+Dashboard for administrators with telemetry and visitor data.
+MQTT protocol for secure robot-to-dashboard communication.
+On-device implementation with API/cloud fallback.
+
+### Value Proposition
+
+For visitors: Personalized, engaging, and interactive museum tours.
+For administrators: Reduced staff interruptions, real-time monitoring, and analytics.
+For museums: Enhanced reputation, modernization, and higher visitor satisfaction.
+
+### Product Lifecycle
+
+_If the project continues, a good lifecycle would be:_
+
+* Introduction (Year 1): MVP deployment at Yamaha Museum.
+* Growth (Years 2–3): Scale to other museums, add navigation and multilingual support.
+* Maturity (Years 4–5): Expand into other industries (corporate and educational spaces).
+* Renewal: Regular updates with AI models, improved hardware, and custom content modules.
 
