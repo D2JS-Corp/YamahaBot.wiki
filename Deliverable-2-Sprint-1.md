@@ -56,9 +56,9 @@ Short-term (This semester): Deploy MVP robot at Yamaha Museum, validate usabilit
 
 Long-term (Future project): Scale to multiple museums globally, expand with advanced navigation and analytics modules. Develop a platform adaptable to other industries (corporate exhibitions, theme parks, universities).
 
-# Business Description
+## Business Description
 
-## History and Background
+### History and Background
 
 The origins of this project are closely tied to Yamaha’s Museum. The company identified a recurring challenge: factory personnel had to interrupt their production activities in order to guide or attend to museum visitors. This not only reduced operational efficiency but also limited the quality of the visitor experience. Given Yamaha’s ongoing commitment to innovation and technological advancement, the idea of creating a museum assistant robot emerged as a practical and forward-looking solution.
 
@@ -74,9 +74,9 @@ Innovation: Harnessing AI and engineering to solve real-world challenges.
 Collaboration: Leveraging diverse technical skills to build a unified system.
 Accessibility: Designing user-friendly and inclusive solutions for a broad audience
 
-# Market Analysis
+## Market Analysis
 
-## Market Research
+### Market Research
 According to ICOM (International Council of Museums), there are over 95,000 museums worldwide with increasing demand for digital and interactive experiences.
 Visitor expectations are evolving toward personalized, tech-driven cultural experiences, especially among younger audiences.
 
