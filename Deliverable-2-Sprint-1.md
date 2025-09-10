@@ -134,6 +134,18 @@ _If the project continues, a good lifecycle would be:_
 
 # 5. Implementation
 
+Code Repositories
+
+The project is divided into multiple repositories to ensure modularity, independent development, and easier maintenance. Each repository focuses on a specific concern, avoiding code coupling and allowing parallel work by different team members.
+
+Backend repository: https://github.com/D2JS-Corp/yamaha_bot_backend
+
+Frontend repository (main branch for tablet and dev-dashboard branch for the dashboard): https://github.com/D2JS-Corp/YamahaBotFrontend 
+
+AI Agent repository: https://github.com/D2JS-Corp/YamahaBotAgents
+
+Wiki repository: https://github.com/D2JS-Corp/YamahaBot
+
 ## Schedule
 
 The project is organized insprints following Scrum. The schedule is realistic and detailed, accounting for technical dependencies and progressive maturation of the MVP.
