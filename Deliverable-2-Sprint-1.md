@@ -132,3 +132,84 @@ _If the project continues, a good lifecycle would be:_
 * Maturity (Years 4–5): Expand into other industries (corporate and educational spaces).
 * Renewal: Regular updates with AI models, improved hardware, and custom content modules.
 
+# 5. Implementation
+
+## Schedule
+
+The project is organized insprints following Scrum. The schedule is realistic and detailed, accounting for technical dependencies and progressive maturation of the MVP.
+
+| Week  | Main activity                                                      | Expected deliverable                                  |
+| ----- | ------------------------------------------------------------------ | ----------------------------------------------------- |
+| 1–2   | Project planning and initial documentation                         | Scope and vision document                   |
+| 3–4   | Prototype of interaction pipeline (basic STT → LLM → TTS)          | Functional proof-of-concept                 |
+| 5–6   | Integration with tablet and visitor interface; basic UI deployment | Navigable prototype                         |
+| 7–8   | MQTT communication setup with dashboard                            | Robot ↔ dashboard data channel operational  |
+| 9–10  | Dashboard implementation with real-time monitoring                 | Functional dashboard                        |
+| 11–12 | Testing in simulated environment (Gazebo + RViz)                   | Technical validation in simulation          |
+| 13–14 | Pilot testing on the physical robot at the museum                  | Robot operating with real visitors          |
+| 15–16 | Final adjustments and MVP delivery                                 | Documented MVP delivered                    |
+## Key Milestones
+
+Milestones are defined to be measurable and achievable, aligned with MVP goals:
+
+### Conversational interaction prototype (Week 4)
+- **Description:** The system captures audio and responds with synthesized voice.  
+- **Success criteria:** ≥ 80% of responses are coherent and on-topic.
+
+### Tablet–robot integration (Week 6)
+- **Description:** The visitor interface launches automatically in visitor mode.  
+- **Success criteria:** Visitors can interact without authentication; visitor mode loads reliably.
+
+### MQTT channel operational (Week 8)
+- **Description:** The robot publishes basic telemetry (battery, position, connection) to the dashboard.  
+- **Success criteria:** Message latency < 1s for 95% of messages under normal conditions.
+
+### Functional admin dashboard (Week 10)
+- **Description:** Real-time visualization of robot data and ability to modify routes.  
+- **Success criteria:** Admin can monitor telemetry and send route updates through the dashboard.
+
+### Simulator testing complete (Week 12)
+- **Description:** Full interaction flow validated in Gazebo + RViz.  
+- **Success criteria:** Simulated robot responds to interactions and publishes telemetry as expected.
+
+### Physical pilot test (Week 14)
+- **Description:** Full interaction cycle tested with real visitors at the Yamaha Museum.  
+- **Success criteria:** Interaction comprehension rate ≥ 70% in real-world conditions.
+
+### MVP delivery (Week 16)
+- **Description:** Final documentation and deployed MVP at Yamaha Museum.
+
+---
+
+## Required Resources
+
+To meet the schedule and hit milestones, the following resources are required:
+
+### Human resources
+| Role                     | Responsibility                                                                 |
+| ------------------------- | ----------------------------------------------------------------------------- |
+| Backend developers (1)    | Integrate LLM, STT/TTS pipeline, MQTT, and backend services.                  |
+| Frontend developer (2)    | Visitor tablet UI and admin dashboard.                                        |
+| SCRUM Master (1)          | Sprint planning, daily follow-up, coordination with hardware/robotic team.    |
+| Robotics expert / advisor (1) | Support on simulation, ROS integration, and TurtleBot configuration.    |
+
+### Technological resources
+| Resource                        | Purpose                                                                 |
+| ------------------------------- | ----------------------------------------------------------------------- |
+| TurtleBot 4 Standard            | Mobile robot platform for pilot and integration.                        |
+| Embedded tablet                 | Visitor interface and audio capture device.                             |
+| NVIDIA Jetson Orin Nano         | On-device compute for STT, LLM inference (or for local model serving).  |
+| Sensors                         | LiDAR (RPLIDAR-A1), depth camera (OAK-D-PRO), RFID reader (M7E-HECTO), mmWave human detector (Rd-03D). |
+| Local server / Docker containers | Host backend services (FastAPI/Flask), LLM service, and MQTT broker.   |
+| MQTT broker                     | Eclipse Mosquitto or equivalent for real-time messaging.                |
+| Simulation environment          | Gazebo + RViz for pre-deployment testing.                               |
+| Development tooling             | GitHub (backlog), Figma (prototype), CI/CD basics (optional).           |
+
+---
+
+## Justification
+
+- **Human resources** cover the essential skill sets: AI/ML integration, backend, frontend, and robotics. The mix ensures parallel progress across pipeline, UI, and hardware integration.  
+- **Hardware items** are required to validate functionality on the target platform (TurtleBot + Jetson) and to reproduce museum conditions (sensors and tablet).  
+- **Simulation tools** reduce risk by enabling validation before physical tests, saving time and preventing costly failures during the pilot.  
+- **MQTT and containerized services** provide a robust, testable communication backbone and make the system easier to deploy and maintain.  
