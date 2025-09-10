@@ -3,6 +3,7 @@ Welcome to the official documentation for the Museum-Robot project, developed as
 This wiki provides detailed and structured information about the development of the project, , which focuses on the software development and engineering of a museum robot for Yamaha, including deliverables, progress updates, and key decisions made throughout each sprint. It serves as a collaborative record of the design, integration, and evolution of the system. :)
 
 [Deliverable 1 Sprint 0](Deliverable-1-Sprint-0)
+
 [Deliverable 2 Sprint 1](Deliverable-2-Sprint-1)
 
 ### Meetings
