@@ -199,8 +199,8 @@ To meet the schedule and hit milestones, the following resources are required:
 | TurtleBot 4 Standard            | Mobile robot platform for pilot and integration.                        |
 | Embedded tablet                 | Visitor interface and audio capture device.                             |
 | NVIDIA Jetson Orin Nano         | On-device compute for STT, LLM inference (or for local model serving).  |
-| Sensors                         | LiDAR (RPLIDAR-A1), depth camera (OAK-D-PRO), RFID reader (M7E-HECTO), mmWave human detector (Rd-03D). |
-| Local server / Docker containers | Host backend services (FastAPI/Flask), LLM service, and MQTT broker.   |
+| Sensors                         | The robot sensors |
+| Local server / Docker containers | Host backend services (FastAPI), LLM service, and MQTT broker.   |
 | MQTT broker                     | Eclipse Mosquitto or equivalent for real-time messaging.                |
 | Simulation environment          | Gazebo + RViz for pre-deployment testing.                               |
 | Development tooling             | GitHub (backlog), Figma (prototype), CI/CD basics (optional).           |
