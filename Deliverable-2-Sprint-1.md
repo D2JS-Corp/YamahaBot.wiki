@@ -261,3 +261,5 @@ Tested areas:
 ### Stakeholder demonstration
 - Two walkthrough sessions with the product owner were executed.  
 - During these demos, the product owner provided immediate qualitative feedback.  
+
+Disclaimer: We did few tests in code as such since in sprint 2 we will develop and connect all the core functionalities that we worked on in sprint 1 that are worth testing more formally.
