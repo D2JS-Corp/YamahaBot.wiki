@@ -236,3 +236,28 @@ In the backend repository we've develop a **CI Pipeline** to ensure correct form
 
 ## Code Management
 We've separated all the components in different repositories to ensure a good code management and prevent collisions in the development phase following the **GitHub Flow** workflow. Every component can be found in this organization's repositories.
+
+# 7. Testing
+
+## Scope
+
+Tested areas:
+
+* Conversational interaction pipeline: audio capture → transcription → response generation → speech output.
+* Agent logic: prompt/context handling, fallback behavior, and short-term conversational context.
+* Backend flows: event ingestion, state updates, and metrics aggregation.
+* Dashboard: visualization of live events, manual editing of routes, and event detail views.
+
+## Test activities performed
+
+### Design-level checks
+- Reviewed prompt and context formatting rules and exercised example inputs to verify consistent output structure.  
+- Validated dialog-history trimming logic and decision branches for low-confidence replies.  
+
+### Integration demonstrations
+- Simulated end-to-end conversations through the full pipeline in a controlled environment; tracked timestamps to validate latency targets.  
+- Verified that published events appeared on the dashboard within expected time windows and that administrators could edit route steps and push updates.  
+
+### Stakeholder demonstration
+- Two walkthrough sessions with the product owner were executed.  
+- During these demos, the product owner provided immediate qualitative feedback.  
