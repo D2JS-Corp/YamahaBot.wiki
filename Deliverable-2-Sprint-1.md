@@ -225,3 +225,14 @@ To meet the schedule and hit milestones, the following resources are required:
 - **Hardware items** are required to validate functionality on the target platform (TurtleBot + Jetson) and to reproduce museum conditions (sensors and tablet).  
 - **Simulation tools** reduce risk by enabling validation before physical tests, saving time and preventing costly failures during the pilot.  
 - **MQTT and containerized services** provide a robust, testable communication backbone and make the system easier to deploy and maintain.  
+
+# 6. Code Development
+
+## Functional Requirements
+All the requirements covered in this sprint can be found in the project backlog [here](https://github.com/orgs/D2JS-Corp/projects/2).
+
+## Code Quality
+In the backend repository we've develop a **CI Pipeline** to ensure correct format and naming conventions, using **Pylint** and **GitHub Actions**. We are currently developing a similar Pipeline for the frontend repositories.
+
+## Code Management
+We've separated all the components in different repositories to ensure a good code management and prevent collisions in the development phase following the **GitHub Flow** workflow. Every component can be found in this organization's repositories.
