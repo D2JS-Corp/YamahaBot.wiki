@@ -112,6 +112,12 @@ Month | Clients / Sales | Revenue (COP) | Expenses (COP) | Net (COP)
 
 ### Balance and Break-even Point
 
+* **Estimated break-even point:** Month 4(After securing 2 software deployments)
+* **ROI (Return on Investment):** ~185% after first operational year
+* **Profitability:** The project becomes sustainable once it reaches 2–3 clients, equivalent to about 0M COP monthly revenue.
+
+<img width="1156" height="132" alt="image" src="https://github.com/user-attachments/assets/da05ac4f-b8fb-4804-8313-9a4d960f1097" />
+
 
 
 
