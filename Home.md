@@ -6,6 +6,8 @@ This wiki provides detailed and structured information about the development of 
 
 [Deliverable 2 Sprint 1](Deliverable-2-Sprint-1)
 
+[Deliverable 3 Sprint 2](Deliverable-3-Sprint-2)
+
 ### Meetings
 1. [Weeklys, meetings and binnacle](Weekly)
 1. [Weeklys, meetings | Sprint 2](Weekly2)
