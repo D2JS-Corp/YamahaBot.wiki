@@ -118,13 +118,99 @@ Month | Clients / Sales | Revenue (COP) | Expenses (COP) | Net (COP)
 
 <img width="1156" height="132" alt="image" src="https://github.com/user-attachments/assets/da05ac4f-b8fb-4804-8313-9a4d960f1097" />
 
+# Usability Testing Protocol
 
+### Project Name
 
+Intelligent Robot System for Yamaha Museum
 
+### Main Objective
 
+Evaluate the usability of the web application (admin dashboard) to ensure an effective, efficient, and satisfactory user experience for the final users (museum administrators).
 
+##Test Logistics
 
+###Test Description
 
+The usability test will focus on the admin dashboard, which allows the administrator to:
 
+* View real-time robot data (location, battery, current task).
+* Edit or plan the robot’s route.
+* Manage information about the motorcycles and interaction responses.
+* Assess the general understanding and ease of use of the system.
+
+### Location
+
+Innovation Lab – Universidad EAFIT, Medellín, Colombia
+
+### Date
+
+Week of November 4–8, 2025
+
+### Duration
+
+Approximately 1 hour per session
+(10 minutes setup, 40 minutes testing, 10 minutes feedback)
+
+### Participants
+
+Name / Role | Function during test
+-- | --
+Member 1 – Lead Evaluator | Directs the session, explains tasks, observes performance.
+Member 2 – Observer | Records time, errors, expressions, and user comments.
+Member 3 – Technical Assistant | Sets up and ensures correct operation of the system.
+Member 4 – Documentation Coordinator | Records results, feedback, and user insights.
+User (Simulated Museum Administrator) | Performs the assigned tasks and provides feedback.
+
+### Equipment Used
+
+* 1 Laptop running the web dashboard with MQTT connection
+* 1 Tablet simulating the robot interface
+* Wi-Fi network connection
+* Observation sheets and feedback forms
+* Timer or stopwatch application
+* Screen recording tool (optional, with participant consent)
+
+## Session Activity Flow
+
+1. Test Setup
+
+* Configure the laptop and verify access to the system.
+* Prepare observation tools and documents.
+
+2. User Contextualization
+
+* Explain the test purpose and process.
+* Clarify that the system is being evaluated, not the user.
+
+3. Session Execution
+
+* Present specific tasks related to the usability hypotheses.
+* Record time, errors, doubts, and user reactions.
+
+4. Closing and Feedback
+
+* Thank the participant for their time.
+* Conduct a short post-test interview and collect final feedback.
+
+## Hypotheses, Tasks, and Questions
+
+# | Usability Hypothesis | Task | Associated Question
+-- | -- | -- | --
+1 | The user can easily identify and access main dashboard sections. | Navigate through the system and locate "Robot Route," "Robot Data," and "Motorcycle Management" sections. | Was it easy to find the main sections?
+2 | The user can intuitively modify the robot’s route. | Edit the robot’s route on the interactive map and save changes. | Was it clear how to modify and save a route?
+3 | The user can understand the robot’s data display. | Review the robot’s real-time data (location, battery, messages). | Was the information easy to understand?
+4 | The user can edit motorcycle data without help. | Access the "Motorcycle Management" section and edit one record. | Were the steps for editing clear and intuitive?
+5 | The user can complete tasks without major errors or assistance. | Complete all assigned tasks without evaluator help. | Were there any moments you didn’t know how to proceed?
+6 | The user perceives the system as fast and reliable. | Switch between dashboard sections and monitor response time. | How would you rate the system’s speed and stability?
+7 | The visual design supports intuitive navigation. | Explore the dashboard freely and comment on its design. | Was the layout and color scheme appropriate and clear?
+
+## Final Considerations
+
+* Tests will be conducted in a controlled lab environment, with the possibility of a second field phase in the museum.
+* Results will be analyzed using average task time, success rate, number of errors, and System Usability Scale (SUS) feedback.
+* Findings will guide improvements to the dashboard design and enhance the administrator’s user experience in future iterations.
+
+# Automated Software Testing
 
 
