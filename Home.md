@@ -10,4 +10,5 @@ This wiki provides detailed and structured information about the development of 
 
 ### Meetings
 1. [Weeklys, meetings and binnacle](Weekly)
-1. [Weeklys, meetings | Sprint 2](Weekly2)
+2. [Weeklys, meetings | DELIVERY 2](Weekly2)
+3. [Weeklys, meetings | DELIVERY 3](Weekly3)
