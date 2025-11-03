@@ -1,5 +1,3 @@
-#  Sprint 3
-
 ## 8. Risks and contingences
 
 ID | Risk | Type | Prob. | Impact | Early Signals | Mitigation (ex-ante) | Contingency (playbook)
