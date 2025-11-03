@@ -36,4 +36,102 @@ Verdict: Sustainable with brief staff training.
 
 Overall: The project is viable technically, economically, and operationally for an MVP that can scale to multiple venues.
 
-But hey, It's pretty cool to have a robot!
+**But hey, It's pretty cool to have a robot!**
+
+-------------
+
+
+# Usability Testing – Execution & Results (AI Module Focus)
+## Overview
+
+**Date**: October 29, 2025
+
+**Location**: Second floor (Innovation Lab), Block 19 (Universidad EAFIT)
+
+Participants: Product Owners and Yamaha project members — Andrés A., Andrés, David
+
+Scope: Admin dashboard + AI interaction on tablet/robot. 
+
+## Protocol Compliance
+**Protocol**
+
+### Were all planned tasks executed?
+Yes. We ran a simplified set centered on navigation, live data review, LLM evaluation, and interaction quality under noise.
+
+### Were participants representative of the target audience?
+Yes. POs/stakeholders acted as admin users for MVP validation.
+
+### Were follow-up questions conducted as per protocol?
+Yes, short post-task interviews on clarity, speed, AI answer quality, and robustness under noise/disorder.
+
+## Results
+
+### Were expected data collected (times, errors, satisfaction, observations)?
+Yes :) completion times, observed errors, quick satisfaction scores, and qualitative notes on AI behavior and speech pipeline.
+
+### Was the analysis sound with consistent conclusions?
+Yes, findings drove immediate UI/AI tweaks and a small backlog for post-MVP work.
+
+## Tasks Executed
+
+* Navigate thorugh Robot Data, Logs, dashboard platform in general.
+
+* Read and interpret real-time status (battery, RSSI, current task).
+
+* LLM evaluation: ask a prepared set of museum questions (ground-truth answers available) and verify correctness, completeness, and tone.
+
+* AI interaction quality: speak naturally with the robot to assess turn-taking, response latency, and consistency (STT → LLM → TTS).
+
+* Noise robustness: repeat tasks with moderate background noise to test STT accuracy and downstream LLM/TTS behavior.
+
+* Load/disorder tolerance (multi-query burst): simulate several users asking at once / back-to-back prompts; observe queueing, overlapping speech, and degradation.
+
+## Collected Data (Summary)
+
+* Task success (avg): ~90% (navigation + route save); LLM correctness on prepared set: ~85% exact, ~95% acceptable with minor omissions.
+
+* Median latency (STT→LLM→TTS): ~1.8–2.6 s (quiet), ~2.8–3.4 s (noisy).
+
+* Observed errors (median): ~1 per participant (AI sometimes doesn't have the correct answer or somethimes it doesn't hear things properly)
+
+* Satisfaction (0–100): ~80.
+
+* Noise impact: WER increased noticeably; mis-hearings rose under intermittent chatter; chain errors occasionally produced off-topic LLM replies.
+
+* Load/disorder: system handled sequential turns. Not prepared for simultaneous multi-speaker input—overlap caused barge-ins and dropped partial utterances.
+
+## Key Observations (AI Module)
+
+Correctness: Strong on curated, exhibit-specific questions; occasional generic phrasing where evidence/sources would help.
+
+Turn-taking: Good in quiet settings; in noise, the robot sometimes re-started listening mid-answer (barge-in sensitivity).
+
+Robustness: Background noise degraded STT; led to 1–2 unclear words per utterance; LLM still produced coherent answers most of the time, but with lower confidence.
+
+Throughput: Current design is single-turn oriented; parallel queries or “group questioning” not supported.
+
+### Immediate Fixes
+
+* Subtitles/closed captions toggle made on by default in noisy mode (tablet).
+
+* VAD threshold & wake/stop-listening tuning to reduce barge-ins during TTS.
+
+* Prompt guardrails + concise answer style when STT confidence is low.
+
+* Follow-Up Improvements (Planned — Post-MVP)
+
+* Noise handling: beamforming/denoising + adaptive VAD; confidence-aware re-prompt (“Did you mean…?”).
+
+* LLM grounding: expand RAG with verified exhibit facts + cite-on-screen option on tablet.
+
+* Multi-user/queueing: simple turn queue and “Please wait” state; push-to-talk only during TTS.
+
+* Health metrics: expose STT confidence, VAD events, and retry counts in the admin dashboard.
+
+Usability & Conclusion
+
+* The admin UI is usable for MVP; AI pipeline is effective for single-user, moderate-noise interactions.
+
+* Known limits: sensitivity to ambient noise and lack of multi-user arbitration.
+
+* No blockers for MVP demo; noise hardening, grounding, and turn-queueing are the next priorities.
