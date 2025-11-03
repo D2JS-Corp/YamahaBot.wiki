@@ -128,10 +128,10 @@ Throughput: Current design is single-turn oriented; parallel queries or “group
 
 * Health metrics: expose STT confidence, VAD events, and retry counts in the admin dashboard.
 
-Usability & Conclusion
+Usability & AI Conclusion
 
-* The admin UI is usable for MVP; AI pipeline is effective for single-user, moderate-noise interactions.
+The admin UI is usable for MVP; AI pipeline is effective for single-user, moderate-noise interactions.
 
-* Known limits: sensitivity to ambient noise and lack of multi-user arbitration.
+Known limits: sensitivity to ambient noise and lack of multi-user arbitration.
 
-* No blockers for MVP demo; noise hardening, grounding, and turn-queueing are the next priorities.
+No blockers for MVP demo; noise hardening, grounding, and turn-queueing are the next priorities.
