@@ -192,4 +192,6 @@ Provides a solid baseline performance (F1 ≈ 0.63) for future fine-tuning on do
 
 In general only data have to be improved, but we still waiting for Yamaha :) 
 
+### User Manual
 
+The user manual is a video and can be watch on this [link](https://youtu.be/xZYtH9-GXXI).
