@@ -184,7 +184,7 @@ Demonstrates strong contextual comprehension and responsible behavior.
 
 Requires improvement in precision and keyword completeness to align answers more closely with reference data.
 
-Provides a solid baseline performance (F1 ≈ 0.63) for future fine-tuning on domain-specific corpora.
+Provides a solid baseline performance (F1 ≈ 0.63) for future fine-tuning on domain-specific knowledge.
 
 In general only data have to be improved, but we still waiting for Yamaha :) 
 
