@@ -194,4 +194,4 @@ In general only data have to be improved, but we still waiting for Yamaha :)
 
 ### User Manual
 
-The user manual is a video and can be watch on this [link](https://youtu.be/xZYtH9-GXXI).
+The user manual is explained in a video and can be viewed at this [link](https://youtu.be/xZYtH9-GXXI).
