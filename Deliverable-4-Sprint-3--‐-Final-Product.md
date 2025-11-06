@@ -195,3 +195,9 @@ In general only data have to be improved, but we still waiting for Yamaha :)
 ### User Manual
 
 The user manual is explained in a video and can be viewed at this [link](https://youtu.be/xZYtH9-GXXI).
+
+### Deployment & Architecture
+
+<img width="912" height="729" alt="imagen" src="https://github.com/user-attachments/assets/69c3646f-0ce7-4c98-9118-572b2561fc23" />
+
+Evidence of the deployment and architecture can be found in a video at this [link](https://youtu.be/s2KbAnxgUF8).
