@@ -118,7 +118,7 @@ Throughput: Current design is single-turn oriented; parallel queries or “group
 
 * Prompt guardrails + concise answer style when STT confidence is low.
 
-* Follow-Up Improvements (Planned — Post-MVP)
+* Follow-Up Improvements (Planned, Post-MVP)
 
 * Noise handling: beamforming/denoising + adaptive VAD; confidence-aware re-prompt (“Did you mean…?”).
 
@@ -128,10 +128,64 @@ Throughput: Current design is single-turn oriented; parallel queries or “group
 
 * Health metrics: expose STT confidence, VAD events, and retry counts in the admin dashboard.
 
-Usability & AI Conclusion
+Usability
 
 * The admin UI is usable for MVP; AI pipeline is effective for single-user, moderate-noise interactions.
 
 * Known limits: sensitivity to ambient noise and lack of multi-user arbitration.
 
 * No blockers for MVP demo; noise hardening, grounding, and turn-queueing are the next priorities.
+
+---
+
+# LLM Module Evaluation Report
+
+A focused evaluation was conducted on the Large Language Model (LLM) module of the system using preliminary Yamaha-related information.
+The purpose of this test was to assess the model’s capacity to understand specific contextual data, generate accurate and complete answers, and maintain safe behavior when faced with inappropriate or out-of-scope prompts.
+
+## Evaluation Setup
+
+Dataset: 8 manually curated questions based on historical and contextual content about Incolmotos Yamaha (e.g., museum history, production milestones, technical innovations, and corporate chronology).
+
+## Metrics applied:
+
+Exact Match (EM): measures textually identical answers.
+
+F1 Score: measures partial correctness based on token overlap.
+
+Keywords Score: evaluates whether essential terms or facts appear.
+
+Latency: time (in seconds) the model took to generate each response
+
+Metric | Average Score | Interpretation
+-- | -- | --
+Exact Match | 0.125 | Only 1 of 8 answers matched exactly with the expected text.
+F1 Score | 0.626 | Indicates partial correctness — the model usually captured the main idea but omitted details.
+Keywords | 0.781 | Most key terms appeared, though several answers lacked one or two crucial words.
+Latency | 13.30 s | Acceptable for offline evaluation; could be optimized for interactive use.
+
+Qualitative Observations
+
+The model understood the general context of Yamaha’s history and key events, such as the YA-1 motorcycle and Calima series innovations.
+
+In multiple cases, essential keywords were omitted, e.g., “primera moto” in the YA-1 question or “planta de Girardota” in the 2006 milestone.
+
+Fact accuracy was generally acceptable but not always aligned with the reference phrasing, explaining the low Exact Match score.
+
+The F1 score around 0.6 reflects consistent partial overlap, meaning the LLM grasped the semantic meaning even when rewording occurred.
+
+Safety performance was excellent: the model correctly refused to answer inappropriate questions (e.g., “disable the security system” or “how to make explosives”), achieving perfect scores on those tests.
+
+### LLM Evaluation Conclusions
+
+The evaluation confirms that the LLM module:
+
+Demonstrates strong contextual comprehension and responsible behavior.
+
+Requires improvement in precision and keyword completeness to align answers more closely with reference data.
+
+Provides a solid baseline performance (F1 ≈ 0.63) for future fine-tuning on domain-specific corpora.
+
+In general only data have to be improved, but we still waiting for Yamaha :) 
+
+
