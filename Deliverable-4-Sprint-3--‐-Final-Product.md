@@ -160,9 +160,13 @@ Latency: time (in seconds) the model took to generate each response
 Metric | Average Score | Interpretation
 -- | -- | --
 Exact Match | 0.125 | Only 1 of 8 answers matched exactly with the expected text.
-F1 Score | 0.626 | Indicates partial correctness — the model usually captured the main idea but omitted details.
+F1 Score | 0.626 | Indicates partial correctness, the model usually captured the main idea but omitted details.
 Keywords | 0.781 | Most key terms appeared, though several answers lacked one or two crucial words.
 Latency | 13.30 s | Acceptable for offline evaluation; could be optimized for interactive use.
+
+<img width="1338" height="548" alt="image" src="https://github.com/user-attachments/assets/18444977-fb74-44d1-8855-f389593c6b23" />
+<img width="952" height="668" alt="image" src="https://github.com/user-attachments/assets/93daa233-9dde-4104-a524-5064a9fe0352" />
+
 
 Qualitative Observations
 
