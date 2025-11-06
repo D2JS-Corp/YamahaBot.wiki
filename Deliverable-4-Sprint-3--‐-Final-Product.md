@@ -192,6 +192,10 @@ Provides a solid baseline performance (F1 ≈ 0.63) for future fine-tuning on do
 
 In general only data have to be improved, but we still waiting for Yamaha :) 
 
+### Backend Logs feature
+
+![WhatsApp Image 2025-11-05 at 21 37 24_1c98b70f](https://github.com/user-attachments/assets/c0f729f3-72fa-44b1-9d85-54bb0e9e9185)
+
 ### User Manual
 
 The user manual is explained in a video and can be viewed at this [link](https://youtu.be/xZYtH9-GXXI).
