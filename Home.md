@@ -8,7 +8,7 @@ This wiki provides detailed and structured information about the development of 
 
 [Deliverable 3 Sprint 2](Deliverable-3-Sprint-2)
 
-[Deliverable 4 Sprint 2](Deliverable-3-Sprint-2)
+[Deliverable 4 Sprint 3 ‐ Final Product](Deliverable-4-Sprint-3‐Final-Product)
 
 ### Meetings
 1. [Weeklys, meetings and binnacle](Weekly)
