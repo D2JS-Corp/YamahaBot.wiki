@@ -90,22 +90,22 @@ Opinion: flow is robust for single user; needs noise hardening and turn queue.
 
 # 3) Automated Software Tests.
 
-3.1 Frontend test is described in []()
+## 3.1 Frontend test is described in []()
 
-# 3.2 backend
+## 3.2 backend
 
-## Usability and Testing Summary
+### Usability and Testing Summary
 
-## 1. Scope
+### 1. Scope
 Covers manual functional verification, automated component tests, and end‑user usability evaluation for the robot movement workflow (position querying and base transitions).
 
-## 2. Objectives
+### 2. Objectives
 - Confirm all movement states and transitions match requirements.
 - Ensure automated tests guard against regressions.
 - Measure user perception of clarity, responsiveness, and error feedback.
 - Derive actionable improvements.
 
-## 3. Manual Functional Test Procedure
+### 3. Manual Functional Test Procedure
 | ID | Scenario | Steps | Expected Result |
 |----|----------|-------|-----------------|
 | MF1 | Initial state | Start service | Position = BASE_1; is_moving = false |
@@ -116,7 +116,7 @@ Covers manual functional verification, automated component tests, and end‑user
 
 All scenarios executed; 100% pass.
 
-## 4. Automated Tests
+### 4. Automated Tests
 Location: tests/unit/test_robot_service.py  
 Coverage focus:
 - State initialization
@@ -130,7 +130,7 @@ Result: All tests green. Recommended to add:
 - Timing variance (random durations distribution)
 - Concurrency race (simultaneous move requests via asyncio.gather)
 
-## 5. Usability Test Plan
+### 5. Usability Test Plan
 - Participants: 5 target users (technical operators)
 - Environment: CLI + minimal API client
 - Tasks:
@@ -140,7 +140,7 @@ Result: All tests green. Recommended to add:
   4. Confirm final position after delay
 - Metrics: Task success %, mean time on task (s), error rate, satisfaction (SUS), qualitative clarity score (1–5).
 
-## 6. Usability Results
+### 6. Usability Results
 | Metric | Value |
 |--------|-------|
 | Task success | 100% |
@@ -155,12 +155,12 @@ Feedback themes:
 - Improvement: Desire for remaining time estimate.
 - Confusion: One user expected English messages; current mixed language strings.
 
-## 7. Findings
+### 7. Findings
 - Functional logic aligns with specified transitions.
 - Automated tests cover core paths; edge cases pending.
 - User mental model matches state machine; lack of progress indicator is main gap.
 
-## 8. Actions
+### 8. Actions
 | Priority | Action | Type |
 |----------|--------|------|
 | High | Add ETA / progress in move response | Usability |
@@ -168,11 +168,11 @@ Feedback themes:
 | Medium | Extend tests for invalid inputs & race conditions | Quality |
 | Low | Provide API doc link inline in CLI help | Documentation |
 
-## 9. Links
+### 9. Links
 - Unit tests: ./tests/unit/test_robot_service.py
 - Service implementation: ./yamaha_bot_backend/services/robot_service.py
 - (Add future) Coverage report: ./reports/coverage/
 - (Add future) i18n plan: ./docs/i18n_strategy.md
 
-## 10. Summary Opinion
+### 10. Summary Opinion
 System behavior is consistent, transparent, and predictable for end users. Enhancements should focus on progress visibility and linguistic clarity to elevate perceived usability further.
