@@ -10,6 +10,8 @@ This wiki provides detailed and structured information about the development of 
 
 [Deliverable 4 Sprint 3 ‐ Final Product](https://github.com/D2JS-Corp/YamahaBot/wiki/Deliverable-4-Sprint-3--%E2%80%90-Final-Product)
 
+[Final Deliverable](Final-Deliverable)
+
 ### Meetings
 1. [Weeklys, meetings and binnacle](Weekly)
 2. [Weeklys, meetings | DELIVERY 2](Weekly2)
