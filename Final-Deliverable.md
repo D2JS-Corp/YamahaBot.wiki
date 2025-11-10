@@ -28,18 +28,6 @@ Handles all server-side logic, data management, and API endpoints. It serves as 
 ### 2. Frontend
 **Repository:** [Yamaha Bot Frontend](https://github.com/D2JS-Corp/YamahaBotFrontend)  
 Provides the user interfaces for the Yamaha Bot system:
-- **Main branch:** Tablet interface used by the robot for user interaction.
-- **dev-dashboard branch:** Administrative dashboard for system monitoring and management.
-
-### 3. AI Agent
-**Repository:** [Yamaha Bot Agents](https://github.com/D2JS-Corp/YamahaBotAgents)  
-Implements the core artificial intelligence functionalities, including natural language processing, response generation, and communication with the backend through MQTT and APIs.### 1. Backend
-**Repository:** [Yamaha Bot Backend](https://github.com/D2JS-Corp/yamaha_bot_backend)  
-Handles all server-side logic, data management, and API endpoints. It serves as the communication bridge between the AI agent, frontend interfaces, and the database.
-
-### 2. Frontend
-**Repository:** [Yamaha Bot Frontend](https://github.com/D2JS-Corp/YamahaBotFrontend)  
-Provides the user interfaces for the Yamaha Bot system:
 - / root connects with agent and runs simulation.
 - /dashboard connects with bacckend and retrieve and show and send data.
 
