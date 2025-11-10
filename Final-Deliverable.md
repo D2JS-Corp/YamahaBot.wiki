@@ -90,9 +90,10 @@ Opinion: flow is robust for single user; needs noise hardening and turn queue.
 
 # 3) Automated Software Tests.
 
-## 3.1 Frontend test is described in []()
+## 3.1 Frontend tests
+The frontend module automated test is described [here](https://github.com/D2JS-Corp/YamahaBot/wiki/Deliverable-3-Sprint-2#tools-and-frameworks-used)
 
-## 3.2 backend
+## 3.2 Backend tests
 
 ### Usability and Testing Summary
 
@@ -176,3 +177,7 @@ Feedback themes:
 
 ### 10. Summary Opinion
 System behavior is consistent, transparent, and predictable for end users. Enhancements should focus on progress visibility and linguistic clarity to elevate perceived usability further.
+
+## AI Testing
+
+The automated testing for this module is basically the evaluator, which is totally automatized and it is described [here](https://github.com/D2JS-Corp/YamahaBot/wiki/Deliverable-4-Sprint-3--%E2%80%90-Final-Product#llm-module-evaluation-report)
