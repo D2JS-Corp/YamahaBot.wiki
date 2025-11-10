@@ -1,6 +1,6 @@
 # 1) Software Product
 
-1.1 MVP Overview
+## 1.1 MVP Overview
 
 The MVP enables visitor–robot interaction (STT→LLM→TTS), an admin dashboard with real‑time monitoring (MQTT), and operation in a static environment (Yamaha Museum). Implemented components:
 
@@ -12,13 +12,13 @@ Backend: STT/LLM/TTS orchestration, REST/WebSocket endpoints, MQTT integration.
 
 AI Agent: prompts, guardrails, initial RAG for museum data, focused LLM evaluation.
 
-General architecture diagram
+## General architecture diagram
 <img width="1127" height="471" alt="image" src="https://github.com/user-attachments/assets/5d1faa71-59b4-458a-a7e2-48271ce9955c" />
-Zoom-in softwware architecture made by us
+## Zoom-in softwware architecture made by us
 <img width="1166" height="553" alt="image" src="https://github.com/user-attachments/assets/7da225dc-d955-4209-b028-3c29fea4beb4" />
 
 
-1.2 Run (local / docker)
+## 1.2 Run (local / docker)
 Every guide to run each module is in its repository (README). 
 
 ### 1. Backend
@@ -35,7 +35,7 @@ Provides the user interfaces for the Yamaha Bot system:
 **Repository:** [Yamaha Bot Agents](https://github.com/D2JS-Corp/YamahaBotAgents)  
 Implements the core artificial intelligence functionalities, including natural language processing, response generation, and communication with the backend through MQTT and APIs.
 
-1.3 Definition of Done (MVP)
+### 1.3 Definition of Done (MVP)
 
 Latency < 3 s (STT→LLM→TTS) in quiet rooms; captions ON by default in noisy mode.
 
@@ -43,7 +43,7 @@ Dashboard shows battery, position, RSSI and logs near real‑time (~1 s) via MQT
 
 LLM guardrails on (safe refusals for inappropriate prompts).
 
-1.4 Conclusions & alternatives
+### 1.4 Conclusions & alternatives
 
 What works: stable MQTT channel; voice interaction; usable admin panel for MVP.
 
