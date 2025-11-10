@@ -181,3 +181,15 @@ System behavior is consistent, transparent, and predictable for end users. Enhan
 ## 3.3) AI Testing
 
 The automated testing for this module is basically the evaluator, which is totally automatized and it is described [here](https://github.com/D2JS-Corp/YamahaBot/wiki/Deliverable-4-Sprint-3--%E2%80%90-Final-Product#llm-module-evaluation-report)
+
+# 4) Usability Tests
+
+The protocol is described [here](https://github.com/D2JS-Corp/YamahaBot/wiki/Deliverable-3-Sprint-2#usability-testing-protocol) and the Results are described [here](https://github.com/D2JS-Corp/YamahaBot/wiki/Deliverable-4-Sprint-3--%E2%80%90-Final-Product#usability-testing--execution--results)
+
+Since the usability test was corrected, the following usability test with a person which is not in the project's group is presented below:
+
+# PENDIENTE
+
+
+# Appendix A
+Look out the [backlog](https://github.com/orgs/D2JS-Corp/projects/2)
