@@ -50,3 +50,40 @@ What works: stable MQTT channel; voice interaction; usable admin panel for MVP.
 Known limits: ambient noise increases WER; no multi‑user arbitration; partial grounding.
 
 Alternatives: beamforming/denoise; push‑to‑talk during TTS; expand RAG; turn queue.
+
+-----
+
+# 2) Manual Functional Tests (20%)
+
+## 2.1 Process & method
+
+Test Cases per Requirement (MVP): STT, LLM, TTS, MQTT, Dashboard, Routes.
+
+Iterative execution per sprint (prototype → integration → sim → physical pilot).
+
+Board tracking with status, evidence (screens, videos) and result (OK/KO, bugs).
+
+## 2.2 Requirement ↔ Test Case Matrix
+ID | Requirement (summary) | Test Case (TC) | Key steps | Expected result
+-- | -- | -- | -- | --
+R1 | STT from tablet | TC-01 Basic STT | Speak a sentence; see transcript | ≥ 90% correct text in quiet room
+R2 | LLM generates answer | TC-02 Exhibit QA | Ask about bike X | Coherent, on‑topic answer
+R3 | TTS | TC-03 TTS output | Play voice | Clear audio, no clipping
+R4 | MQTT telemetry | TC-04 Telemetry | Publish mock/real | Dashboard updates < 1 s
+R5 | Voice/location trigger | TC-05 Trigger | “Hola Robot” / zone | Robot starts listening
+R6 | Spanish supported | TC-06 ES language | Full flow in ES | Entire pipeline in ES
+R7 | Map with route | TC-07 Map/route | Edit & save route | Route persisted & published
+R8 | System health on dashboard | TC-08 Health | Battery, RSSI, task | Indicators & colors OK
+R9 | Off‑path alerts | TC-09 Alerts | Simulate deviation | Visible notification
+
+## 2.3 Execution protocol (template)
+
+Preconditions: services up; MQTT topics live; exhibit data loaded.
+Procedure: 1) Pick TC, 2) Run steps, 3) Record time, result, notes, 4) Open issue if KO.
+Acceptance: 100% of critical TCs (R1–R4, R7–R8) OK.
+
+## 2.4 Results & takeaways
+
+Coverage: all Must MVP features validated in sim and limited pilot.
+
+Opinion: flow is robust for single user; needs noise hardening and turn queue.
