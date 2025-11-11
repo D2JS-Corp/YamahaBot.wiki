@@ -203,17 +203,17 @@ Briefing & consent → context + goals.
 
 ### Tasks
 
-Navigate to Robot Data and interpret battery/RSSI/status.
+* Navigate to Robot Data and interpret battery/RSSI/status.
 
-Edit and save a simple route; verify it appears as pending update.
+* Edit and save a simple route; verify it appears as pending update.
 
-Ask 3 exhibit questions on the tablet to evaluate STT→LLM→TTS.
+* Ask 3 exhibit questions on the tablet to evaluate STT→LLM→TTS.
 
-Repeat one question with background chatter to test noise tolerance.
+* Repeat one question with background chatter to test noise tolerance.
 
-Metrics captured → completion (OK/KO), notable delays, observed errors, comments.
+* Metrics captured → completion (OK/KO), notable delays, observed errors, comments.
 
-Debrief → quick interview on clarity, speed, and perceived reliability.
+* Debrief → quick interview on clarity, speed, and perceived reliability.
 
 ### Results
 
@@ -221,7 +221,7 @@ All tasks completed successfully; navigation and route save understood without a
 
 **Finding 1** — Slight response delay: Participants perceived a small delay before answers (consistent with prior latency targets).
 
-**Finding 2 **— Low tolerance to background noise: STT degraded with chatter; one re‑prompt was needed.
+**Finding 2** — Low tolerance to background noise: STT degraded with chatter; one re‑prompt was needed.
 
 No other issues reported; UI labeling and flows were considered clear.
 
