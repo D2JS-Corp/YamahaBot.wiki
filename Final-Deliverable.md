@@ -51,6 +51,9 @@ Known limits: ambient noise increases WER; no multi‑user arbitration; partial 
 
 Alternatives: beamforming/denoise; push‑to‑talk during TTS; expand RAG; turn queue.
 
+### 1.5 Presentation
+The presentation can be found [here](). This one have diagram's and workflows of the delivered app.
+
 -----
 
 # 2) Manual Functional Tests
@@ -227,11 +230,11 @@ No other issues reported; UI labeling and flows were considered clear.
 
 **Implications / Actions:**
 
-Prioritize noise handling (denoising/beamforming, VAD thresholds) and consider push‑to‑talk during TTS.
+* Prioritize noise handling (denoising/beamforming, VAD thresholds) and consider push‑to‑talk during TTS.
 
-Keep captions enabled by default in noisy environments.
+* Keep captions enabled by default in noisy environments.
 
-Monitor latency and keep STT→LLM→TTS within agreed targets; prefer on‑device/in‑LAN paths when possible.
+* Monitor latency and keep STT→LLM→TTS within agreed targets; prefer on‑device/in‑LAN paths when possible.
 
 # Appendix A
 Look out the [backlog](https://github.com/orgs/D2JS-Corp/projects/2)
