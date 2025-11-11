@@ -188,8 +188,50 @@ The protocol is described [here](https://github.com/D2JS-Corp/YamahaBot/wiki/Del
 
 Since the usability test was corrected, the following usability test with a person which is not in the project's group is presented below:
 
-# PENDIENTE
+## 4.1 External Usability Session — Innovation Lab (EAFIT)
 
+**Objective:** Validate the MVP with two external students (non‑team) simulating museum admins, focusing on responsiveness and robustness to ambient noise.
+
+**Participants:** 2 external students (not involved in the project).
+**Location:** Innovation Lab, Universidad EAFIT.
+**Date: **Nov 2025.
+**Duration:** ~45 minutes (setup 5', tasks 30', debrief 10').
+
+Session Protocol (aligned with prior protocol):
+
+Briefing & consent → context + goals.
+
+### Tasks
+
+Navigate to Robot Data and interpret battery/RSSI/status.
+
+Edit and save a simple route; verify it appears as pending update.
+
+Ask 3 exhibit questions on the tablet to evaluate STT→LLM→TTS.
+
+Repeat one question with background chatter to test noise tolerance.
+
+Metrics captured → completion (OK/KO), notable delays, observed errors, comments.
+
+Debrief → quick interview on clarity, speed, and perceived reliability.
+
+### Results
+
+All tasks completed successfully; navigation and route save understood without assistance.
+
+**Finding 1** — Slight response delay: Participants perceived a small delay before answers (consistent with prior latency targets).
+
+**Finding 2 **— Low tolerance to background noise: STT degraded with chatter; one re‑prompt was needed.
+
+No other issues reported; UI labeling and flows were considered clear.
+
+**Implications / Actions:**
+
+Prioritize noise handling (denoising/beamforming, VAD thresholds) and consider push‑to‑talk during TTS.
+
+Keep captions enabled by default in noisy environments.
+
+Monitor latency and keep STT→LLM→TTS within agreed targets; prefer on‑device/in‑LAN paths when possible.
 
 # Appendix A
 Look out the [backlog](https://github.com/orgs/D2JS-Corp/projects/2)
