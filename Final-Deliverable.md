@@ -52,7 +52,7 @@ Known limits: ambient noise increases WER; no multi‑user arbitration; partial 
 Alternatives: beamforming/denoise; push‑to‑talk during TTS; expand RAG; turn queue.
 
 ### 1.5 Presentation
-The presentation can be found [here](). This one have diagram's and workflows of the delivered app.
+The presentation can be found [here](https://www.canva.com/design/DAG4a6SHeZo/0WLkHdo8aAK5eq3aWgS_cw/edit?utm_content=DAG4a6SHeZo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton). This one have diagram's and workflows of the delivered app.
 
 -----
 
